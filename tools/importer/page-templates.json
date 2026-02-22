@@ -1,0 +1,31 @@
+{
+  "templates": [
+    {
+      "name": "hyundai-homepage",
+      "urls": ["https://www.hyundai.com.br/"],
+      "description": "Hyundai Brazil homepage with hero carousel, vehicle showroom, promotional mosaics, offers, services hub, and promotional cards",
+      "blocks": [
+        {
+          "name": "carousel",
+          "instances": [".hyundai-carousel-container"]
+        },
+        {
+          "name": "hero",
+          "instances": [".full-video-page"]
+        },
+        {
+          "name": "cards",
+          "instances": [
+            ".vehicle-showroom",
+            "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_1161884039 .mosaic",
+            "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_1796570009 .mosaic"
+          ]
+        },
+        {
+          "name": "columns",
+          "instances": [".call-page", ".link-hub"]
+        }
+      ]
+    }
+  ]
+}
